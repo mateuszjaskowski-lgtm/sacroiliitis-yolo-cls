@@ -1,0 +1,4 @@
+{
+  "YOLO26x": "YOLO26x_seed1",
+  "DenseNet121": "DenseNet121_seed5"
+}

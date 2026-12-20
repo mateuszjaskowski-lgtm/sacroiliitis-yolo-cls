@@ -1,0 +1,12 @@
+{
+  "training_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "bootstrap_seed": 1,
+  "dataset_split": "fixed across all seeds",
+  "primary_endpoint": "mean run-specific test QWK for YOLO26x"
+}

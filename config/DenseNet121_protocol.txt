@@ -1,0 +1,1 @@
+Torchvision DenseNet121 IMAGENET1K_V1; all layers fine-tuned; classifier dropout .3. Shared Ultralytics spatial/brightness augmentation. ImageNet normalization inside DenseNet. AdamW beta1 .937 beta2 .999; bias/norm without decay; cosine LR; EMA; latest maximal validation top1 checkpoint. Matched budget, not exhaustive architecture-specific tuning.

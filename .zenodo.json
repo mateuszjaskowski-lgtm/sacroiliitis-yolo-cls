@@ -1,0 +1,47 @@
+{
+  "title": "Deep learning grading of radiographic sacroiliitis: development and external multicenter validation of a YOLO-based model",
+  "upload_type": "software",
+  "version": "1.1.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Jaśkowski, Mateusz",
+      "affiliation": "Saint Lucas Hospital, Rheumatology Department, Końskie, Poland",
+      "orcid": "0009-0003-7303-9600"
+    },
+    {
+      "name": "Górski, Paweł",
+      "affiliation": "Saint Lucas Hospital, Department of Radiology and Diagnostic Imaging, Końskie, Poland",
+      "orcid": "0009-0008-2389-7750"
+    },
+    {
+      "name": "Guzera, Zbigniew",
+      "affiliation": "Saint Lucas Hospital, Rheumatology Department, Końskie, Poland",
+      "orcid": "0009-0006-0263-0964"
+    },
+    {
+      "name": "Podgórski, Michał",
+      "affiliation": "III Department of Radiology and Diagnostic Imaging, Medical University of Lodz",
+      "orcid": "0000-0003-4513-0602"
+    }
+  ],
+  "description": "<p>This software accompanies a two-centre retrospective study of radiographic sacroiliitis in 754 adults investigated for suspected axial spondyloarthritis from January 2022 to January 2026. Two radiologists independently graded the same prepared image of one randomly selected sacroiliac joint per patient and resolved disagreements by consensus.</p><p>The development centre in Łódź provided 490 training and 113 validation images. An independent centre in Końskie provided 151 external test images. Age at radiography and recorded sex came from each centre’s radiology information system. They describe the cohorts and were not model inputs.</p><p>YOLO26x-cls and DenseNet-121 were each trained with five seeds. Internal validation accuracy determined checkpoint selection. The task was five-grade classification of an individual joint, not patient-level diagnosis.</p><p>The archive includes the training notebook, analysis scripts, training settings, checkpoint provenance and aggregate results. The public audit recomputes label-based point estimates from confusion matrices. Radiographs, masks, individual records, predictions and trained weights are not included.</p><p>Version 1.1.0 includes a script for authorised users to check saved predictions and Eigen-CAM audit records. The accompanying notes distinguish logged validation accuracy from saved predictions and explain the batch settings used for the maps. The study results and training notebook are unchanged.</p>",
+  "keywords": [
+    "sacroiliitis",
+    "sacroiliac joints",
+    "radiography",
+    "ordinal classification",
+    "deep learning",
+    "YOLO26",
+    "DenseNet-121",
+    "external validation",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mateuszjaskowski-lgtm/sacroiliitis-yolo-cls",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

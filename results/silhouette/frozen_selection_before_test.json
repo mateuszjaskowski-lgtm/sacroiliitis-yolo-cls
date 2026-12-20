@@ -1,0 +1,26 @@
+{
+  "silhouette_map_SVM": {
+    "model": "silhouette_map_SVM",
+    "C": 1.0,
+    "gamma": 0.0011882741398360202,
+    "gamma_multiplier": 1.0,
+    "QWK": 0.49213483146067416,
+    "accuracy": 0.40707964601769914,
+    "balanced_accuracy": 0.33075757575757575,
+    "macro_F1": 0.26749999999999996,
+    "MAE": 0.7610619469026548,
+    "checkpoint_sha256": "d182c704583a09d2bcc7d73f86a1692e12580ea73e014c2677b2b749840fb692"
+  },
+  "morphometry_SVM": {
+    "model": "morphometry_SVM",
+    "C": 100.0,
+    "gamma": 0.00666666666666667,
+    "gamma_multiplier": 0.1,
+    "QWK": 0.49498271355088963,
+    "accuracy": 0.37168141592920356,
+    "balanced_accuracy": 0.35107744107744104,
+    "macro_F1": 0.36275214147554574,
+    "MAE": 0.8584070796460177,
+    "checkpoint_sha256": "5526df465c63df910d9e9d8e01b949b0e973d1e9a8bb538d041b1ed22994a365"
+  }
+}

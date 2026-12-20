@@ -1,0 +1,11 @@
+architecture,grade,n,unanimous,all_correct,all_wrong,same_wrong_grade_all_five
+YOLO26x,0,37,20,20,0,0
+YOLO26x,1,44,22,20,5,2
+YOLO26x,2,32,11,11,1,0
+YOLO26x,3,27,19,19,0,0
+YOLO26x,4,11,11,11,0,0
+DenseNet121,0,37,20,20,0,0
+DenseNet121,1,44,15,13,3,2
+DenseNet121,2,32,14,13,1,1
+DenseNet121,3,27,19,19,0,0
+DenseNet121,4,11,11,11,0,0

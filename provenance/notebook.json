@@ -1,0 +1,10 @@
+{
+  "input": "Sacroiliitis_NEW_5seeds_local_checkpoint_fix.ipynb",
+  "source_sha256": "ebea1d241f8260e6241146a474d124647a32d48c3fd5c7b46fd2d12a984fa9af",
+  "publication_edits": [
+    "Cleared notebook execution outputs and metadata",
+    "Reset an author-specific resume default and renamed the suggested Drive folder",
+    "Removed the final historical repair appendix for a superseded notebook"
+  ],
+  "scope": "No training, selection or metric code was otherwise substituted."
+}

@@ -1,0 +1,7 @@
+{
+  "python": "3.13.15",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_memory_bytes": 85094825984
+}

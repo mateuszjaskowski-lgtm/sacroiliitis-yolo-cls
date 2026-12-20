@@ -1,0 +1,21 @@
+{
+  "models": {
+    "YOLO26x": "yolo26x-cls.pt",
+    "DenseNet121": "torchvision/DenseNet121_Weights.IMAGENET1K_V1"
+  },
+  "epochs": 100,
+  "imgsz": 640,
+  "batch": 16,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "analysis_seed": 1,
+  "bootstraps": 2000,
+  "hierarchical_bootstraps": 2000,
+  "test_description": "held-out test",
+  "one_image_per_patient_confirmed": true
+}

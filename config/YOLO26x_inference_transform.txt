@@ -1,0 +1,6 @@
+Compose(
+    Resize(size=640, interpolation=bilinear, max_size=None, antialias=True)
+    CenterCrop(size=(640, 640))
+    ToTensor()
+    Normalize(mean=tensor([0., 0., 0.]), std=tensor([1., 1., 1.]))
+)

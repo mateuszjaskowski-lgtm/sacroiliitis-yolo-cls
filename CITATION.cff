@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the archived release used in your analysis."
+type: software
+title: "Deep learning grading of radiographic sacroiliitis: development and external multicenter validation of a YOLO-based model"
+version: "1.1.0"
+date-released: 2026-12-20
+doi: "10.5281/zenodo.25458762"
+license: MIT
+repository-code: "https://github.com/mateuszjaskowski-lgtm/sacroiliitis-yolo-cls"
+authors:
+  - given-names: "Mateusz"
+    family-names: "Jaśkowski"
+    affiliation: "Saint Lucas Hospital, Rheumatology Department, Końskie, Poland"
+    orcid: "https://orcid.org/0009-0003-7303-9600"
+  - given-names: "Paweł"
+    family-names: "Górski"
+    affiliation: "Saint Lucas Hospital, Department of Radiology and Diagnostic Imaging, Końskie, Poland"
+    orcid: "https://orcid.org/0009-0008-2389-7750"
+  - given-names: "Zbigniew"
+    family-names: "Guzera"
+    affiliation: "Saint Lucas Hospital, Rheumatology Department, Końskie, Poland"
+    orcid: "https://orcid.org/0009-0006-0263-0964"
+  - given-names: "Michał"
+    family-names: "Podgórski"
+    affiliation: "III Department of Radiology and Diagnostic Imaging, Medical University of Lodz"
+    orcid: "https://orcid.org/0000-0003-4513-0602"

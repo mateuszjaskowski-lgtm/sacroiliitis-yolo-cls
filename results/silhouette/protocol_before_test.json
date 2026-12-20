@@ -1,0 +1,54 @@
+{
+  "analysis": "post hoc shape-only classifier controls",
+  "white_threshold": 250,
+  "foreground": "largest 8-connected non-white component; interior holes filled",
+  "features_primary": "64 by 64 silhouette occupancy map; no intensity features",
+  "features_secondary": [
+    "area_fraction",
+    "bbox_width_fraction",
+    "bbox_height_fraction",
+    "bbox_aspect_ratio",
+    "bbox_centre_x",
+    "bbox_centre_y",
+    "centroid_x",
+    "centroid_y",
+    "std_x",
+    "std_y",
+    "covariance_xy",
+    "bbox_fill_fraction",
+    "boundary_pixel_fraction",
+    "coordinate_covariance_eigenvalue_min",
+    "coordinate_covariance_eigenvalue_max"
+  ],
+  "classifier": "RBF support vector classifier, no class weights, no probability fitting",
+  "Cs": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "gamma_multipliers": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "fit_split": "train only; no train+val refit",
+  "selection": "validation QWK; ties accuracy then smaller C then smaller gamma multiplier",
+  "primary_endpoint": "test QWK of silhouette-map classifier",
+  "secondary_endpoints": [
+    "accuracy",
+    "balanced_accuracy",
+    "macro_F1",
+    "MAE"
+  ],
+  "bootstrap": "paired ordinary test-image percentile bootstrap, conditional on fitted models",
+  "permutations": "fixed-prediction test-label permutation; one-sided QWK association test, not refitting",
+  "interpretation": "information in recovered silhouette; not a causal test of the original YOLO or DenseNet",
+  "patient_assumption": "one image per patient, as reported by the authors; not verified by image hashes",
+  "split_provenance": "provided archive split retained; this analysis does not establish its selection history or institutional provenance",
+  "mask_limitation": "mask recovered from PNG whiteness, not an independently stored original manual contour; whole foreground silhouette includes size and position",
+  "bootstrap_replicates": 2000,
+  "permutation_replicates": 9999,
+  "analysis_seed": 20261101
+}

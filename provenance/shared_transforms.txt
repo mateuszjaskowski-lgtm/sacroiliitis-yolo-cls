@@ -1,0 +1,16 @@
+TRAIN
+Compose(
+    RandomResizedCrop(size=(640, 640), scale=(0.95, 1.0), ratio=(0.75, 1.3333), interpolation=bilinear, antialias=True)
+    RandomHorizontalFlip(p=0.5)
+    ColorJitter(brightness=(0.9, 1.1), contrast=(0.9, 1.1), saturation=None, hue=None)
+    ToTensor()
+    Normalize(mean=tensor([0., 0., 0.]), std=tensor([1., 1., 1.]))
+    RandomErasing(p=0.0, scale=(0.02, 0.33), ratio=(0.3, 3.3), value=0, inplace=True)
+)
+EVAL
+Compose(
+    Resize(size=640, interpolation=bilinear, max_size=None, antialias=True)
+    CenterCrop(size=(640, 640))
+    ToTensor()
+    Normalize(mean=tensor([0., 0., 0.]), std=tensor([1., 1., 1.]))
+)

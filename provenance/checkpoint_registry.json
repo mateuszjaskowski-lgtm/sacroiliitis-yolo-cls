@@ -1,0 +1,62 @@
+{
+  "YOLO26x_seed1": {
+    "architecture": "YOLO26x",
+    "seed": 1,
+    "checkpoint_sha256": "b93acbb423f28abdd5449591eb710bf1970350a8afa409a55d3d38141171ae14",
+    "validation_accuracy": 0.89381
+  },
+  "DenseNet121_seed1": {
+    "architecture": "DenseNet121",
+    "seed": 1,
+    "checkpoint_sha256": "e7dfa19902c420886af09ee299a053b0a7a29023bd4d6a84a5f8e100a49363eb",
+    "validation_accuracy": 0.831858407079646
+  },
+  "YOLO26x_seed2": {
+    "architecture": "YOLO26x",
+    "seed": 2,
+    "checkpoint_sha256": "5d9199810e6baf19d110c94783f612d90109dd3be3bb95228d22c7f2880ac591",
+    "validation_accuracy": 0.86726
+  },
+  "DenseNet121_seed2": {
+    "architecture": "DenseNet121",
+    "seed": 2,
+    "checkpoint_sha256": "0c6a235beca45cf2d03aded7555fcb7b14e397aefa2e8e834b0d7f29629e11f0",
+    "validation_accuracy": 0.8584070796460177
+  },
+  "YOLO26x_seed3": {
+    "architecture": "YOLO26x",
+    "seed": 3,
+    "checkpoint_sha256": "65b15e19df86c404647566e50612ae46c1b1045587746cb64694c7cc5fd970fd",
+    "validation_accuracy": 0.84956
+  },
+  "DenseNet121_seed3": {
+    "architecture": "DenseNet121",
+    "seed": 3,
+    "checkpoint_sha256": "9b8107027da50c1dcc659b76faf54a3edc2094e7d97fcbe6d7857cb22b021597",
+    "validation_accuracy": 0.8407079646017699
+  },
+  "YOLO26x_seed4": {
+    "architecture": "YOLO26x",
+    "seed": 4,
+    "checkpoint_sha256": "a1ccf73ffcd4833a36009b1c47f9aad5b4cdd0c515338b3493e094da4631e5bc",
+    "validation_accuracy": 0.84071
+  },
+  "DenseNet121_seed4": {
+    "architecture": "DenseNet121",
+    "seed": 4,
+    "checkpoint_sha256": "9a019954b61583ca5883c5e652f8a5593f3e72d117ce293bccf89b8ac8fb93b9",
+    "validation_accuracy": 0.8584070796460177
+  },
+  "YOLO26x_seed5": {
+    "architecture": "YOLO26x",
+    "seed": 5,
+    "checkpoint_sha256": "fb674172f4f06c9d60871dd861fd2a31cd30233e7d27e366cf4a43a772c246f3",
+    "validation_accuracy": 0.88496
+  },
+  "DenseNet121_seed5": {
+    "architecture": "DenseNet121",
+    "seed": 5,
+    "checkpoint_sha256": "df13a460a00151d028f48647759ef3a0f93f921ca9d5f67a73dab0485358ce58",
+    "validation_accuracy": 0.8849557522123894
+  }
+}

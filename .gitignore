@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+restricted/
+private_outputs/
+*.zip
+*.pt
+*.pth
+*.png
+*.dcm
+.env
